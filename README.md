@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Hawaii
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Hawaii, United States, which global-law reads at `united-states/hawaii-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Hawaii, United States, which global-law reads at `united-states/hawaii/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Hawaii in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 7,311 decisions from 1980-05-06 to the end of the source (Haw., Haw. App., P.3d).
